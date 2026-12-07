@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Habiba Jafrin – UI/UX & Visual Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#efe6d2;--paper:#FFFBF0;--ln:#3b3b3b;--ink:#3b3b3b;--mute:#6d675b;--pk:#FFC9D4;--yl:#FFE9A0;--gr:#CDEAC0;--bl:#C6DDF5;--pu:#D9CCF2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#1d1b21;--paper:#2b2830;--ln:#e8e0d0;--ink:#f1ebdd;--mute:#b5ad9d;--pk:#8f4a5c;--yl:#8a7530;--gr:#4c7041;--bl:#41648c;--pu:#6a5a96}}
+:root[data-theme="dark"]{--desk:#1d1b21;--paper:#2b2830;--ln:#e8e0d0;--ink:#f1ebdd;--mute:#b5ad9d;--pk:#8f4a5c;--yl:#8a7530;--gr:#4c7041;--bl:#41648c;--pu:#6a5a96}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;height:100%}
+body{font-family:Gaegu,'Poppins',cursive;font-size:1.2rem;line-height:1.35;background:var(--desk) radial-gradient(color-mix(in srgb,var(--ln) 12%,transparent) 1.5px,transparent 2px) 0 0/22px 22px;color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px dashed #e8648a;outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-weight:700;line-height:1.05}
+.bx{position:relative}
+.bx::before{content:"";position:absolute;inset:0;border:2.5px solid var(--ln);border-radius:var(--r,14px);filter:url(#rough);pointer-events:none}
+.desk{padding:22px 12px 40px}
+.phone{--r:30px;max-width:780px;margin:auto;background:var(--paper);border-radius:30px;padding:10px 14px 0;box-shadow:0 14px 30px -12px rgba(0,0,0,.35);overflow:hidden}
+.phone>*{position:relative}
+.sb{display:flex;justify-content:flex-end;align-items:center;gap:8px;font-weight:700;font-size:1.25rem;padding:4px 10px 8px}
+.bat{width:34px;height:16px;border:2.5px solid var(--ln);border-radius:5px;background:linear-gradient(90deg,#cdeac0 70%,#f7b6c2 70%)}
+.nv{display:flex;gap:10px;align-items:center;padding:10px 6px;border-top:2.5px solid var(--ln);border-bottom:2.5px solid var(--ln);overflow-x:auto;scrollbar-width:none}
+.logo{width:40px;height:40px;flex:none;border-radius:50%;background:#5b8def;color:#fff;display:grid;place-items:center;font:700 1.5rem Gaegu;border:2.5px solid var(--ln)}
+.pill{padding:1px 14px;border-radius:99px;font-weight:700;font-size:1.2rem;flex:none;cursor:pointer;border:0;font-family:inherit;color:var(--ink);background:var(--c);transition:.15s}
+.pill:hover{transform:rotate(-4deg) scale(1.06)}
+.cv{height:150px;overflow:hidden;border-bottom:2.5px solid var(--ln);margin:0 -14px;position:relative}
+.cv svg{width:100%;height:100%;display:block}
+.say{position:absolute;left:50%;top:34px;transform:translateX(-50%);background:var(--paper);border:2.5px solid var(--ln);border-radius:30px;padding:2px 18px;font-weight:700;color:var(--ink);animation:bob 3.4s ease-in-out infinite}
+.say::after{content:"";position:absolute;left:24px;bottom:-9px;width:14px;height:14px;background:var(--paper);border-right:2.5px solid var(--ln);border-bottom:2.5px solid var(--ln);transform:skewY(30deg) rotate(20deg)}
+@keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
+.pf{text-align:center;padding:0 0 14px}
+.av{width:128px;height:128px;margin:-62px auto 6px;position:relative;z-index:2}
+.av svg{width:100%;height:100%;display:block}
+.pf h1{font-size:clamp(2.2rem,6vw,3rem)}
+.stat{font-size:1.1rem;color:var(--mute)}
+.bt{display:flex;gap:10px;justify-content:center;margin:10px 0}
+.bt a,.bt button{font:700 1.1rem Gaegu;padding:2px 16px;border-radius:99px;border:2.5px solid var(--ln);background:var(--c);color:var(--ink);cursor:pointer;transition:.15s}
+.bt a:hover,.bt button:hover{transform:translateY(-2px) rotate(-2deg)}
+.bio{font-size:1.2rem}
+.dd{position:absolute;pointer-events:none;width:64px;opacity:.95}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 4px;border-top:2.5px solid var(--ln);border-bottom:2.5px solid var(--ln);margin:0 -14px;padding-inline:14px}
+.tabs button{flex:none;font:700 1.15rem Gaegu;border:0;border-radius:10px;padding:0 14px;background:transparent;color:var(--ink);cursor:pointer;transition:.15s}
+.tabs button[aria-selected=true]{background:var(--c)}
+.ct{padding:22px 4px 90px}
+.pn{margin-bottom:26px;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.pn[hidden]{display:none}
+.g2{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start}
+.note{--r:6px;padding:18px 20px;background:var(--paper)}
+.note h2,.cb h2{font-size:1.9rem;margin-bottom:6px}
+.row{display:flex;gap:10px;align-items:flex-start;margin:6px 0}
+.row i{font-style:normal;font-size:1.4rem;line-height:1.1}
+.tp{position:absolute;width:62px;height:22px;background:repeating-linear-gradient(45deg,var(--c) 0 6px,color-mix(in srgb,var(--c) 55%,#fff) 6px 12px);opacity:.9;z-index:2}
+.cb{background:var(--pu);border:3px solid var(--ln);border-radius:14px;padding:30px 12px 12px;position:relative}
+.cb .clip{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:54px;height:26px;background:var(--pk);border:2.5px solid var(--ln);border-radius:8px}
+.cb .sheet{background:var(--paper);border-radius:6px;padding:14px 16px;min-height:170px;border:2px solid var(--ln)}
+.cb h2{border-bottom:2.5px solid var(--ln);display:inline-block;font-size:1.6rem}
+.cb ul{padding-left:20px;margin-top:6px}
+.hl{display:inline-block;padding:0 14px;border-radius:6px;margin:18px 0 8px;font-size:1.7rem;font-weight:700;background:var(--c)}
+.strip{--r:8px;padding:12px 16px;background:var(--c);margin-bottom:10px;border-radius:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips i{font-style:normal;font-weight:700;padding:0 14px;border-radius:99px;border:2px solid var(--ln);background:var(--c);transition:.15s;cursor:default}
+.chips i:hover{transform:translateY(-3px) rotate(-4deg)}
+.sub{font-size:1.3rem;font-weight:700;margin:12px 0 6px}
+.post{--r:16px;background:var(--paper);padding:16px 18px;margin-bottom:26px}
+.ph0{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.mini{width:42px;height:42px;border-radius:50%;overflow:hidden;flex:none}
+.mini svg{width:100%;height:100%}
+.ph0 b{display:block;font-size:1.25rem;line-height:1}.ph0 small{color:var(--mute);font-size:1rem}
+.post h3{font-size:1.7rem;margin:4px 0}
+.kind,.d{display:inline-block;font-size:1rem;font-weight:700;background:var(--gr);padding:0 12px;border-radius:99px;border:2px solid var(--ln);margin-bottom:4px}
+.post ul{padding-left:20px;margin:6px 0 10px}
+.tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tools i{font-style:normal;font-size:1rem;background:var(--pk);padding:0 12px;border-radius:99px;border:1.5px solid var(--ln)}
+.proj{margin:0}.proj>div:first-child{margin-bottom:12px}
+.art{background:var(--yl);border-radius:12px;border:2.5px dashed var(--ln);padding:16px;display:flex;justify-content:center;gap:12px;overflow:hidden}
+.ph{width:100px;height:196px;background:var(--paper);border-radius:20px;border:2.5px solid var(--ln);padding:10px 7px;display:flex;flex-direction:column;gap:6px;font:700 .8rem/1.1 Gaegu;transition:.3s;color:var(--ink)}
+.ph:nth-child(2){transform:translateY(16px)}.art:hover .ph{transform:translateY(-6px) rotate(-2deg)}
+.b{border-radius:8px;background:var(--pk)}.b.a{background:var(--pu);display:grid;place-items:center;padding:4px;border-radius:99px}
+.map{flex:1;background:linear-gradient(135deg,var(--gr),var(--yl));border-radius:10px;position:relative}.map::after{content:"🐾";position:absolute;left:36%;top:34%}
+.dash{width:100%;max-width:380px;background:var(--paper);border-radius:16px;border:2.5px solid var(--ln);padding:12px;display:grid;grid-template-columns:54px 1fr;gap:10px;min-height:190px}
+.dash .side{background:var(--pk);border-radius:10px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.st div{height:40px;border-radius:10px;background:var(--yl)}.st div:first-child{background:var(--pk)}.st div:last-child{background:var(--gr)}
+.bars{display:flex;align-items:flex-end;gap:6px;height:80px;margin-top:9px}.bars i{flex:1;background:var(--pk);border-radius:99px 99px 3px 3px}.bars i:nth-child(even){background:var(--bl)}
+.react{display:flex;gap:18px;border-top:2px dashed var(--ln);margin-top:12px;padding-top:6px;font-weight:700}
+.react button{font:700 1.15rem Gaegu;background:none;border:0;color:var(--ink);cursor:pointer}
+.react button.on{color:#e8648a}
+.mut{color:var(--mute);font-size:1rem}
+.ed{margin-bottom:8px}
+.big{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.bb{position:absolute!important;left:0;right:0;bottom:0;height:46px;background:var(--pu);border-top:2.5px solid var(--ln);display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-weight:700;z-index:5}
+.bb .home{width:110px;height:12px;border:2.5px solid var(--ln);border-radius:99px;background:var(--paper)}
+.fab{position:absolute!important;right:16px;bottom:62px;width:46px;height:46px;border-radius:50%;background:var(--gr);border:2.5px solid var(--ln);display:grid;place-items:center;font-size:1.4rem;z-index:6;transition:.15s}
+.fab:hover{transform:rotate(-12deg) scale(1.1)}
+.hello{position:fixed;right:max(0px,calc(50% - 428px));top:46%;writing-mode:vertical-rl;background:var(--pu);border:2.5px solid var(--ln);border-radius:0 14px 14px 0;padding:10px 6px;font-weight:700;letter-spacing:.12em;z-index:20;transform:rotate(180deg);transform-origin:center;display:none}
+@media (min-width:900px){.hello{display:block}}
+.pop{position:fixed;pointer-events:none;z-index:30;font-size:1.3rem;animation:pop 1s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),-80px) scale(1.4);opacity:0}}
+.tw{animation:tw 3s infinite}@keyframes tw{50%{transform:scale(1.2) rotate(10deg)}}
+@media (max-width:640px){.g2{grid-template-columns:1fr}.dd{display:none}.phone{padding-inline:10px}.tabs{margin:0 -10px;padding-inline:10px}.cv{margin:0 -10px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+<symbol id="cloud" viewBox="0 0 64 40"><path d="M12 36Q2 36 4 26 6 18 16 20 18 6 32 8 44 4 48 16 62 14 60 30 58 36 48 36Z" fill="#c6ddf5" stroke="#3b3b3b" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+<symbol id="flower" viewBox="0 0 40 40"><g fill="#ffc9d4" stroke="#3b3b3b" stroke-width="2"><circle cx="20" cy="9" r="7"/><circle cx="31" cy="18" r="7"/><circle cx="27" cy="31" r="7"/><circle cx="13" cy="31" r="7"/><circle cx="9" cy="18" r="7"/></g><circle cx="20" cy="21" r="6" fill="#ffe9a0" stroke="#3b3b3b" stroke-width="2"/></symbol>
+<symbol id="smile" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#ffe9a0" stroke="#3b3b3b" stroke-width="2.4"/><circle cx="14" cy="17" r="2" fill="#3b3b3b"/><circle cx="26" cy="17" r="2" fill="#3b3b3b"/><path d="M12 24Q20 32 28 24" fill="none" stroke="#3b3b3b" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+<div class="desk"><div class="phone bx" id="top">
+<div class="sb"><span aria-hidden="true">⏰</span><span id="clk">10:25</span><span class="bat" aria-hidden="true"></span></div>
+<nav class="nv" aria-label="Main"><span class="logo">H</span>
+<button class="pill" style="--c:var(--pk)" data-go="all">Home</button><button class="pill" style="--c:var(--pu)" data-go="projects">Work</button><button class="pill" style="--c:var(--yl)" data-go="about">About</button><button class="pill" style="--c:var(--gr)" data-go="contact">Contact</button><button class="pill" style="--c:var(--bl)" id="mode" aria-label="Toggle dark mode">🌙</button></nav>
+<div class="cv"><svg viewBox="0 0 700 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="700" height="150" fill="#fbe3e8"/><g stroke="#3b3b3b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="40" y="26" width="92" height="150" rx="14" fill="#fffbf0"/><rect x="52" y="42" width="68" height="20" rx="6" fill="#d9ccf2"/><rect x="52" y="70" width="30" height="30" rx="6" fill="#ffe9a0"/><rect x="90" y="70" width="30" height="30" rx="6" fill="#cdeac0"/><path d="M52 112H120M52 124H100" fill="none"/><rect x="560" y="22" width="110" height="80" rx="10" fill="#c6ddf5"/><circle cx="590" cy="48" r="9" fill="#fffbf0"/><path d="M572 92L598 66 616 84 634 62 660 92Z" fill="#cdeac0"/><path d="M300 120L420 40 428 54 308 134Z" fill="#ffe9a0"/><path d="M300 120L296 138 312 132Z" fill="#f7b6c2"/><path d="M200 70l12 30 14-22 24 8-14-24 20-14-30-2-10-26z" fill="#fffbf0" transform="translate(40 -20) scale(.7)"/></g><g fill="#f5a8b8" stroke="#3b3b3b" stroke-width="2"><path d="M470 36l6 14 15 1-11 10 4 15-14-8-13 8 4-15-11-10 15-1z" fill="#ffe9a0"/><circle cx="170" cy="40" r="6"/><circle cx="520" cy="118" r="5" fill="#c6ddf5"/><circle cx="230" cy="112" r="5" fill="#cdeac0"/></g></svg><a class="say" href="#contact" data-go="contact">Say hi! ♡</a></div>
+<header class="pf"><div class="av"><svg viewBox="0 0 200 200" role="img" aria-label="Cartoon portrait of Habiba"><defs><clipPath id="hc1"><circle cx="100" cy="100" r="96"/></clipPath></defs><g clip-path="url(#hc1)" stroke="#2c2c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect width="200" height="200" fill="#e6dcfb" stroke="none"/><g fill="#fff" stroke="none" opacity=".9"><path d="M30 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM168 60l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<path d="M42 104C28 28 172 28 158 104L170 200H30Z" fill="#1f1a26"/>
+<path d="M156 108C168 150 162 178 154 200H128C140 168 136 140 134 112Z" fill="#1f1a26"/>
+<path d="M18 200C20 164 58 152 100 152 142 152 180 164 182 200Z" fill="#fff"/>
+<path d="M186 200V166C172 152 146 146 126 148 108 164 92 178 80 200Z" fill="#a8438b"/>
+<path d="M150 154C140 172 128 188 120 200M168 160C160 178 152 190 148 200" fill="none" stroke="#7d2c66" stroke-width="2.5"/>
+<path d="M86 150L100 168 114 150" fill="#fff" stroke="none"/>
+<rect x="86" y="126" width="28" height="30" rx="12" fill="#f1c09c"/>
+<path d="M46 106C34 150 38 180 46 200H74C66 170 68 138 66 108Z" fill="#1f1a26"/>
+<ellipse cx="100" cy="92" rx="53" ry="49" fill="#f6cba8"/>
+<path d="M46 96C42 38 92 30 100 38 108 30 158 38 154 96 146 70 124 56 100 50 76 56 54 70 46 96Z" fill="#1f1a26"/>
+<path d="M100 38L100 52" stroke="#4b4160" stroke-width="2"/>
+
+<path d="M62 52C74 44 88 42 94 44" fill="none" stroke="#5a4f70" stroke-width="3"/>
+<ellipse cx="78" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/><ellipse cx="122" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/>
+<circle cx="74.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="118.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="82" cy="106" r="2" fill="#fff" stroke="none"/><circle cx="126" cy="106" r="2" fill="#fff" stroke="none"/>
+<path d="M65 90Q57 90 54 95M135 90Q143 90 146 95" fill="none" stroke-width="2.5"/>
+<path d="M62 80Q78 70 92 78M108 78Q122 70 138 80" fill="none" stroke="#2b2230" stroke-width="3.5"/>
+<ellipse cx="62" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/><ellipse cx="138" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/>
+<path d="M97 112Q100 115 103 112" fill="none" stroke-width="2.2"/>
+
+<path d="M89 123Q100 133 111 123Z" fill="#d97a8f" stroke-width="2.6"/>
+</g><circle cx="100" cy="100" r="96" fill="none" stroke="#2c2c2c" stroke-width="4"/></svg>
+</div>
+<svg class="dd tw" style="left:6%;top:20px;width:80px" aria-hidden="true"><use href="#cloud"/></svg><svg class="dd" style="right:8%;top:6px;width:36px" aria-hidden="true"><use href="#smile"/></svg><svg class="dd tw" style="right:14%;top:70px;width:34px" aria-hidden="true"><use href="#flower"/></svg><svg class="dd" style="left:12%;top:96px;width:30px" aria-hidden="true"><use href="#smile"/></svg>
+<h1>Habiba Jafrin</h1><p class="stat">2 projects • 3 experiences • Dhaka</p>
+<div class="bt"><a href="mailto:habibajafrin84@gmail.com" style="--c:var(--pu)">✉ Hire me</a><a href="#contact" data-go="contact" style="--c:var(--yl)">✏ Say hello</a></div>
+<p class="bio">UI/UX Designer | Visual Designer ✨<br>♡ Multimedia &amp; Creative Technology @ DIU</p></header>
+<div class="tabs" role="tablist" aria-label="Sections">
+<button role="tab" aria-selected="true" data-t="all" style="--c:var(--pk)">All</button><button role="tab" aria-selected="false" data-t="about" style="--c:var(--yl)">About</button><button role="tab" aria-selected="false" data-t="projects" style="--c:var(--gr)">Projects</button><button role="tab" aria-selected="false" data-t="skills" style="--c:var(--bl)">Skills</button><button role="tab" aria-selected="false" data-t="experience" style="--c:var(--pu)">Experience</button><button role="tab" aria-selected="false" data-t="contact" style="--c:var(--pk)">Contact</button></div>
+<main class="ct">
+<section class="pn" data-p="about"><div class="g2">
+<div class="note bx"><span class="tp" style="--c:var(--pk);left:-14px;top:-6px;--r:-35deg;transform:rotate(-35deg)"></span><span class="tp" style="--c:var(--gr);right:-14px;bottom:-4px;transform:rotate(-35deg)"></span>
+<h2>Personal Details</h2>
+<div class="row"><i>📍</i><span>Lives in Ashuliya, Dhaka</span></div>
+<div class="row"><i>🎓</i><span>B.Sc. Multimedia &amp; Creative Technology, Daffodil International University (2023 – now)</span></div>
+<div class="row"><i>💼</i><span>UI/UX Designer at Orion Technologies</span></div>
+<div class="row"><i>🗣</i><span>Bangla (native) · English (professional)</span></div></div>
+<div class="cb"><span class="clip"></span><div class="sheet"><h2>Services Offered</h2><ul><li>UI/UX Design: wireframes &amp; user flows</li><li>Mobile UI Design</li><li>Graphics &amp; Digital Content</li></ul></div></div></div>
+<h2 class="hl" style="--c:var(--bl)">About me</h2>
+<p>Hi! I'm a Multimedia &amp; Creative Technology student who loves UI/UX and visual design. Through academic projects and creative work I've become comfortable with Figma, wireframing, user flows and interface design. I like making digital things that feel simple and friendly. I also joined the NASA Space Apps Challenge from 2022 to 2024 as a UX designer and concept thinker.</p>
+<h2 class="hl" style="--c:var(--gr)">Education</h2>
+<div class="note bx ed"><b>B.Sc. in Multimedia &amp; Creative Technology</b><br>Daffodil International University · 2023 – Present<div class="mut">UI/UX Design · Immersive Learning · Visual &amp; Digital Design · Creative Problem Solving</div></div>
+<div class="note bx ed"><b>Higher Secondary Certificate</b> · Gazipur Govt. Khan School &amp; College · Science · 2021 · GPA 4.17 / 5.00</div>
+<div class="note bx ed"><b>Secondary School Certificate</b> · Gazipur Govt. Khan School · Science · 2019 · GPA 4.28 / 5.00</div>
+<h2 class="hl" style="--c:var(--pu)">Open to</h2>
+<div class="strip bx" style="--c:var(--yl)">🌼 UI/UX and visual design work. Send me a message!</div></section>
+
+<section class="pn" data-p="projects"><h2 class="hl" style="--c:var(--gr)">Projects</h2>
+<div class="post bx"><div class="ph0"><span class="mini"><svg viewBox="0 0 200 200" role="img" aria-label="Cartoon portrait of Habiba"><defs><clipPath id="hc2"><circle cx="100" cy="100" r="96"/></clipPath></defs><g clip-path="url(#hc2)" stroke="#2c2c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect width="200" height="200" fill="#e6dcfb" stroke="none"/><g fill="#fff" stroke="none" opacity=".9"><path d="M30 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM168 60l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<path d="M42 104C28 28 172 28 158 104L170 200H30Z" fill="#1f1a26"/>
+<path d="M156 108C168 150 162 178 154 200H128C140 168 136 140 134 112Z" fill="#1f1a26"/>
+<path d="M18 200C20 164 58 152 100 152 142 152 180 164 182 200Z" fill="#fff"/>
+<path d="M186 200V166C172 152 146 146 126 148 108 164 92 178 80 200Z" fill="#a8438b"/>
+<path d="M150 154C140 172 128 188 120 200M168 160C160 178 152 190 148 200" fill="none" stroke="#7d2c66" stroke-width="2.5"/>
+<path d="M86 150L100 168 114 150" fill="#fff" stroke="none"/>
+<rect x="86" y="126" width="28" height="30" rx="12" fill="#f1c09c"/>
+<path d="M46 106C34 150 38 180 46 200H74C66 170 68 138 66 108Z" fill="#1f1a26"/>
+<ellipse cx="100" cy="92" rx="53" ry="49" fill="#f6cba8"/>
+<path d="M46 96C42 38 92 30 100 38 108 30 158 38 154 96 146 70 124 56 100 50 76 56 54 70 46 96Z" fill="#1f1a26"/>
+<path d="M100 38L100 52" stroke="#4b4160" stroke-width="2"/>
+
+<path d="M62 52C74 44 88 42 94 44" fill="none" stroke="#5a4f70" stroke-width="3"/>
+<ellipse cx="78" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/><ellipse cx="122" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/>
+<circle cx="74.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="118.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="82" cy="106" r="2" fill="#fff" stroke="none"/><circle cx="126" cy="106" r="2" fill="#fff" stroke="none"/>
+<path d="M65 90Q57 90 54 95M135 90Q143 90 146 95" fill="none" stroke-width="2.5"/>
+<path d="M62 80Q78 70 92 78M108 78Q122 70 138 80" fill="none" stroke="#2b2230" stroke-width="3.5"/>
+<ellipse cx="62" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/><ellipse cx="138" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/>
+<path d="M97 112Q100 115 103 112" fill="none" stroke-width="2.2"/>
+
+<path d="M89 123Q100 133 111 123Z" fill="#d97a8f" stroke-width="2.6"/>
+</g><circle cx="100" cy="100" r="96" fill="none" stroke="#2c2c2c" stroke-width="4"/></svg>
+</span><div><b>Habiba Jafrin</b><small>shared a project · Academic</small></div></div><article class="proj"><div>
+<span class="kind">Academic project</span><h3>PawSOS — Animal Rescue &amp; Support App</h3>
+<ul><li>Designed user flows, information architecture, wireframes and mobile UI.</li><li>Created rescue reporting, rescuer tracking and veterinary support flows.</li><li>Developed reusable components using Atomic Design.</li></ul>
+<div class="tools"><i>Figma</i><i>FigJam</i><i>Adobe Illustrator</i></div></div>
+<div class="art" role="img" aria-label="Concept mobile screens for PawSOS">
+<div class="ph"><b>🐶 Report a rescue</b><div class="b" style="height:44px"></div><div class="b" style="height:20px"></div><div class="b a" style="margin-top:auto">Send alert</div></div>
+<div class="ph"><b>🐾 Track rescuer</b><div class="map"></div><div class="b" style="height:26px"></div></div>
+<div class="ph"><b>💗 Vet support</b><div class="b" style="height:34px"></div><div class="b" style="height:34px"></div><div class="b a" style="margin-top:auto">Call vet</div></div></div></article><div class="react"><button class="like">♡ Like</button><a href="#contact" data-go="contact">💬 Comment</a></div></div>
+<div class="post bx"><div class="ph0"><span class="mini"><svg viewBox="0 0 200 200" role="img" aria-label="Cartoon portrait of Habiba"><defs><clipPath id="hc3"><circle cx="100" cy="100" r="96"/></clipPath></defs><g clip-path="url(#hc3)" stroke="#2c2c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect width="200" height="200" fill="#e6dcfb" stroke="none"/><g fill="#fff" stroke="none" opacity=".9"><path d="M30 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM168 60l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<path d="M42 104C28 28 172 28 158 104L170 200H30Z" fill="#1f1a26"/>
+<path d="M156 108C168 150 162 178 154 200H128C140 168 136 140 134 112Z" fill="#1f1a26"/>
+<path d="M18 200C20 164 58 152 100 152 142 152 180 164 182 200Z" fill="#fff"/>
+<path d="M186 200V166C172 152 146 146 126 148 108 164 92 178 80 200Z" fill="#a8438b"/>
+<path d="M150 154C140 172 128 188 120 200M168 160C160 178 152 190 148 200" fill="none" stroke="#7d2c66" stroke-width="2.5"/>
+<path d="M86 150L100 168 114 150" fill="#fff" stroke="none"/>
+<rect x="86" y="126" width="28" height="30" rx="12" fill="#f1c09c"/>
+<path d="M46 106C34 150 38 180 46 200H74C66 170 68 138 66 108Z" fill="#1f1a26"/>
+<ellipse cx="100" cy="92" rx="53" ry="49" fill="#f6cba8"/>
+<path d="M46 96C42 38 92 30 100 38 108 30 158 38 154 96 146 70 124 56 100 50 76 56 54 70 46 96Z" fill="#1f1a26"/>
+<path d="M100 38L100 52" stroke="#4b4160" stroke-width="2"/>
+
+<path d="M62 52C74 44 88 42 94 44" fill="none" stroke="#5a4f70" stroke-width="3"/>
+<ellipse cx="78" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/><ellipse cx="122" cy="99" rx="10" ry="12" fill="#3b2a28" stroke="none"/>
+<circle cx="74.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="118.500" cy="94" r="4" fill="#fff" stroke="none"/><circle cx="82" cy="106" r="2" fill="#fff" stroke="none"/><circle cx="126" cy="106" r="2" fill="#fff" stroke="none"/>
+<path d="M65 90Q57 90 54 95M135 90Q143 90 146 95" fill="none" stroke-width="2.5"/>
+<path d="M62 80Q78 70 92 78M108 78Q122 70 138 80" fill="none" stroke="#2b2230" stroke-width="3.5"/>
+<ellipse cx="62" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/><ellipse cx="138" cy="114" rx="10" ry="6" fill="#ff9fb4" stroke="none" opacity=".75"/>
+<path d="M97 112Q100 115 103 112" fill="none" stroke-width="2.2"/>
+
+<path d="M89 123Q100 133 111 123Z" fill="#d97a8f" stroke-width="2.6"/>
+</g><circle cx="100" cy="100" r="96" fill="none" stroke="#2c2c2c" stroke-width="4"/></svg>
+</span><div><b>Habiba Jafrin</b><small>shared a project · Personal</small></div></div><article class="proj rev"><div>
+<span class="kind">Personal project</span><h3>Pharmacy Management App</h3>
+<ul><li>Designed a mobile app concept for medicine stock, sales, purchases and transactions.</li><li>Created a simple dashboard for inventory and daily business management.</li><li>Planned user flows for stock management and sales recording.</li></ul>
+<div class="tools"><i>Figma</i><i>FigJam</i></div></div>
+<div class="art" role="img" aria-label="Concept dashboard for the pharmacy app"><div class="dash"><div class="side"></div><div><div class="st"><div></div><div></div><div></div></div><div class="bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:60%"></i><i style="height:75%"></i></div></div></div></div></article><div class="react"><button class="like">♡ Like</button><a href="#contact" data-go="contact">💬 Comment</a></div></div>
+<p class="mut">✨ Illustrations are simplified concept sketches of each project.</p></section>
+
+<section class="pn" data-p="skills"><h2 class="hl" style="--c:var(--bl)">Skills &amp; tools</h2>
+<div class="sub">UI/UX</div><div class="chips"><i style="--c:var(--pk)">Figma</i><i style="--c:var(--yl)">Wireframing</i><i style="--c:var(--gr)">User Flows</i><i style="--c:var(--bl)">Information Architecture</i><i style="--c:var(--pu)">Prototyping</i><i style="--c:var(--pk)">Mobile UI Design</i></div>
+<div class="sub">Visual design &amp; creative</div><div class="chips"><i style="--c:var(--yl)">Graphic Design</i><i style="--c:var(--gr)">Typography</i><i style="--c:var(--bl)">Layout &amp; Composition</i><i style="--c:var(--pu)">Concept Development</i><i style="--c:var(--pk)">Problem Solving</i></div>
+<div class="sub">Tools</div><div class="chips"><i style="--c:var(--gr)">Figma</i><i style="--c:var(--bl)">FigJam</i><i style="--c:var(--pu)">Canva</i><i style="--c:var(--pk)">Adobe Photoshop</i><i style="--c:var(--yl)">Adobe Illustrator</i></div></section>
+
+<section class="pn" data-p="experience"><h2 class="hl" style="--c:var(--pu)">Experience</h2>
+<div class="post bx"><span class="d" style="background:var(--yl)">Sep 2026 – Present</span><h3>UI/UX Designer · Orion Technologies</h3><ul><li>Assist in designing user interfaces and digital experiences.</li><li>Collaborate with the team on ongoing design projects.</li><li>Contribute ideas and improve designs based on feedback.</li></ul></div>
+<div class="post bx"><span class="d">Mar 2025 – Sep 2025</span><h3>Campus Ambassador &amp; Technical Team Designer · GoEdu</h3><ul><li>Created graphics and digital content for the platform.</li><li>Supported promotional and communication materials.</li><li>Collaborated with the team on design tasks.</li></ul></div>
+<div class="post bx"><span class="d" style="background:var(--bl)">2022 – 2024</span><h3>NASA Space Apps Challenge Participant</h3><ul><li>UX designer and concept thinker on NASA Space Apps projects.</li></ul></div></section>
+
+<section class="pn" data-p="contact" id="contact"><h2 class="hl" style="--c:var(--pk)">Contact info</h2>
+<div class="note bx"><span class="tp" style="--c:var(--bl);right:30px;top:-12px;transform:rotate(8deg)"></span>
+<div class="row"><i>✉️</i><a href="mailto:habibajafrin84@gmail.com">habibajafrin84@gmail.com</a></div>
+<div class="row"><i>📞</i><a href="tel:+8801979636838">+880 1979 636838</a></div>
+<div class="row"><i>📍</i><span>Ashuliya, Dhaka</span></div>
+<div class="big"><a class="pill" style="--c:var(--pu);border:2.5px solid var(--ln)" href="mailto:habibajafrin84@gmail.com">Send an email</a><a class="pill" style="--c:var(--gr);border:2.5px solid var(--ln)" href="tel:+8801979636838">Call me</a></div></div></section>
+</main>
+<a class="fab bx" href="mailto:habibajafrin84@gmail.com" aria-label="Email Habiba">✏️</a>
+<div class="bb"><span>‹</span><span class="home"></span><span id="dt"></span></div>
+</div></div>
+<a class="hello" href="#contact" data-go="contact">HELLO! ♡</a>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function show(t){$$('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));$$('.pn').forEach(p=>p.hidden=!(t==='all'||p.dataset.p===t));}
+function go(t){show(t);const el=t==='all'?$('#top'):$('[data-p="'+t+'"]');el.scrollIntoView({behavior:'smooth',block:'start'})}
+$$('.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+$$('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.go)}));
+$$('.like').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'♥ Liked':'♡ Like'});
+function tick(){const d=new Date();$('#clk').textContent=d.toLocaleTimeString('en',{hour:'2-digit',minute:'2-digit',hour12:false});$('#dt').textContent=d.toLocaleDateString('en',{month:'short',day:'numeric'})+' | '+$('#clk').textContent}
+tick();setInterval(tick,30000);
+$('#mode').onclick=()=>{const r=document.documentElement,dark=(r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';r.dataset.theme=dark?'light':'dark';$('#mode').textContent=dark?'🌙':'☀️'};
+document.addEventListener('click',e=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<5;i++){const s=document.createElement('span');s.className='pop';s.textContent=['💖','✨','🌸'][i%3];s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.setProperty('--x',(Math.random()*80-40)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}});
+</script></body></html>
